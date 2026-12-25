@@ -1,5 +1,7 @@
 # Hourly Solana Trading Bot — volatility-filtered trend / mean-reversion blend
 
+[![make.fun competition](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+
 Entry for the [Hourly Solana Trading Bot Challenge (Dec 23)](https://make.fun/c/u-anhtan7d123-hourly-solana-trading-3554cf3e)
 on make.fun: a deterministic TypeScript bot for the `agent-fun/bars-replay/v1`
 sandbox, trading hourly bars across FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH
